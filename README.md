@@ -258,7 +258,6 @@ results/
 ├── src/
 │   ├── experiment.py              # Solver benchmark
 │   └── analysis.py                # Null-model analysis (z-scores)
-├── materiale_corso/               # Course material (text extracts)
 ├── data/                          # Reserved for future datasets
 └── results/
     ├── figures/                   # Tracked in git

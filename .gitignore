@@ -25,5 +25,5 @@ slides/
 # Results (samples are large — do not commit)
 results/samples/
 
-# Course material (PDF too large for git)
-materiale_corso/Binder1.pdf
+# Course material — do not publish
+materiale_corso/
